@@ -77,3 +77,23 @@ h1{font-size:clamp(2.25rem,5.65vw,4.75rem);font-weight:800;line-height:1.06;lett
   .top-inner a{font-size:0}
   .top-inner b{font-size:.8125rem}
 }
+/* Banner de inicio (imagen a todo el ancho y alto) */
+.top-banner{position:relative;width:100%;aspect-ratio:1672/941;max-height:min(82vh,760px);min-height:340px;overflow:hidden;background:#3a1a0c}
+.top-banner:after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;z-index:3;background:linear-gradient(90deg,#145b91 0 25%,#ed1c24 25% 50%,#16864a 50% 75%,#f7941d 75%)}
+.top-banner-media,.top-banner-media img{position:absolute;inset:0;display:block;width:100%;height:100%}
+.top-banner-media img{object-fit:cover;object-position:50% 15%}
+.top-banner-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,8,2,.45),rgba(20,8,2,0) 42%)}
+.top-banner-brand{position:absolute;z-index:2;left:clamp(1rem,4vw,4rem);top:50%;transform:translateY(-50%);width:min(19rem,30vw);display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;padding:clamp(1rem,1.8vw,1.5rem);background:rgba(255,255,255,.92);border-radius:14px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.top-banner-logo{display:block;width:clamp(6.5rem,8vw,8.5rem);height:auto}
+.top-banner-rule{width:2.25rem;height:3px;background:#ed1c24;border-radius:2px}
+.top-banner-slogan{margin:0;font:800 clamp(1.15rem,1.9vw,1.75rem)/1.12 var(--display);letter-spacing:-.04em;color:#145b91}
+.top-banner-slogan em{font-family:var(--serif);font-weight:400;color:#e5700f;letter-spacing:-.02em}
+.top-banner-brand small{font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:800px){
+  .top-banner{aspect-ratio:auto;max-height:none;min-height:0;background:#fff}
+  .top-banner-media{position:relative;display:block;aspect-ratio:1672/941}
+  .top-banner-media:after{display:none}
+  .top-banner-brand{position:relative;left:auto;top:auto;transform:none;width:auto;align-items:center;text-align:center;border-radius:0;box-shadow:none;background:#fff;padding:1.25rem 1.25rem 1.75rem}
+  .top-banner-logo{width:7rem}
+  .top-banner-slogan{font-size:1.4rem}
+}

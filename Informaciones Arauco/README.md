@@ -16,7 +16,6 @@ Abre esta carpeta en VS Code y abre `index.html` en el navegador. También puede
 ## Antes de publicar
 
 - Cambia los enlaces genéricos de Facebook e Instagram en `index.html` por los perfiles oficiales.
-- Reemplaza el monograma provisional por el logo oficial cuando esté disponible.
 - Actualiza la nota destacada con una noticia real. La web no publica noticias automáticamente.
 - Confirma autorización y condiciones de uso de las imágenes enlazadas en la galería. Puedes reemplazarlas por imágenes propias en una carpeta `assets/`.
 - Edita los espacios comerciales y los nombres/descripciones de los planes en `index.html` según la oferta vigente.
@@ -27,4 +26,4 @@ Abre esta carpeta en VS Code y abre `index.html` en el navegador. También puede
 - `styles.css`: diseño adaptable para teléfonos y pantallas grandes.
 - `script.js`: menú móvil y año del pie de página.
 - `netlify.toml`: configuración de publicación directa.
-- `assets/logo-informaciones-arauco.jpg`: logo institucional utilizado en el encabezado y el pie de página.
+- `assets/logo-informaciones-arauco.webp`: logo institucional utilizado en el encabezado y el pie de página.
